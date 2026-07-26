@@ -12,4 +12,7 @@
   document.querySelectorAll("[data-account-deletion-url]").forEach((node) => {
     node.href = config.accountDeletionUrl;
   });
+  document.querySelectorAll("[data-deletion-email]").forEach((node) => {
+    node.href = `mailto:${config.supportEmail}?subject=${encodeURIComponent("Asterra account deletion request")}`;
+  });
 })();

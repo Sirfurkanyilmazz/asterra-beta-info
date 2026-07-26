@@ -6,5 +6,5 @@
 window.ASTERRA_BETA_CONFIG = {
   developerName: "SFYilmaz",
   supportEmail: "sirfurkanyilmazz@gmail.com",
-  accountDeletionUrl: "https://hardrp-politik-api.onrender.com/account-deletion"
+  accountDeletionUrl: "https://sirfurkanyilmazz.github.io/asterra-beta-info/account-deletion.html"
 };
